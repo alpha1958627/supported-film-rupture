@@ -180,6 +180,10 @@ python tools/basilisk_midpoint/cluster.py --workspace <私有目录> watch
 python tools/plot_rupture.py --snapshot <私有目录>/bm_snapshot.json
 ```
 
+## 结果：破碎时间与初始厚度
+
+![破碎时间与初始厚度](results/rupture_time_vs_h0.png)
+
 ## 相关仓库
 
 | 仓库 | 关系 |
